@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark only">
+<meta name="supported-color-schemes" content="dark only">
+<title>Daily Brief · 2026-11-30</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  body { margin:0; padding:0; background:#09090b; color:#e4e4e7; font-family:'Space Grotesk',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; -webkit-font-smoothing:antialiased; background-image:radial-gradient(ellipse 900px 500px at 15% -10%,rgba(34,211,238,0.10),transparent),radial-gradient(ellipse 900px 600px at 90% 15%,rgba(245,158,11,0.08),transparent),radial-gradient(ellipse 800px 500px at 50% 100%,rgba(167,139,250,0.10),transparent); background-attachment:fixed; }
+  a { color:inherit; text-decoration:none; }
+  .wrap { max-width:1000px; margin:0 auto; padding:32px 20px; }
+  .serif { font-family:'Instrument Serif','Iowan Old Style','Palatino',Georgia,serif; font-weight:400; letter-spacing:-0.01em; }
+  .kicker { font-size:11px; letter-spacing:0.18em; text-transform:uppercase; color:#71717a; font-weight:600; font-family:'Space Grotesk',sans-serif; }
+  .masthead { display:flex; align-items:baseline; justify-content:space-between; gap:12px; padding-bottom:20px; border-bottom:1px solid #27272a; margin-bottom:22px; }
+  .masthead h1 { margin:0; font-size:46px; line-height:1; font-weight:400; letter-spacing:-0.02em; color:#fafafa; font-family:'Instrument Serif',Georgia,serif; }
+  .masthead h1 em { font-style:italic; color:#e4e4e7; }
+  .masthead .date { font-size:13px; color:#a1a1aa; }
+  .tldr { position:relative; background:rgba(24,24,27,0.55); border:1px solid rgba(255,255,255,0.06); border-radius:14px; padding:16px 20px; margin-bottom:28px; backdrop-filter:blur(18px) saturate(140%); -webkit-backdrop-filter:blur(18px) saturate(140%); box-shadow:0 1px 0 rgba(255,255,255,0.04) inset, 0 10px 30px rgba(0,0,0,0.35); overflow:hidden; }
+  .tldr::before { content:''; position:absolute; inset:0; background:linear-gradient(135deg,rgba(34,211,238,0.08),rgba(245,158,11,0.04) 45%,rgba(167,139,250,0.08)); pointer-events:none; }
+  .tldr > * { position:relative; }
+  .tldr .tldr-label { font-size:10px; letter-spacing:0.18em; text-transform:uppercase; color:#71717a; font-weight:700; margin-bottom:10px; display:block; }
+  .tldr ul { margin:0; padding:0; list-style:none; }
+  .tldr li { padding:8px 0; border-bottom:1px solid #27272a; display:flex; align-items:flex-start; gap:12px; font-size:14px; color:#e4e4e7; line-height:1.45; }
+  .tldr li:last-child { border-bottom:none; }
+  .tldr .t-dot { width:6px; height:6px; border-radius:50%; margin-top:8px; flex-shrink:0; }
+  .tldr .t-col { font-size:10px; letter-spacing:0.1em; text-transform:uppercase; font-weight:700; margin-right:8px; }
+  .hero { background:rgba(24,24,27,0.5); border:1px solid rgba(255,255,255,0.08); border-radius:18px; padding:32px; margin-bottom:32px; position:relative; overflow:hidden; backdrop-filter:blur(24px) saturate(160%); -webkit-backdrop-filter:blur(24px) saturate(160%); box-shadow:0 1px 0 rgba(255,255,255,0.06) inset, 0 20px 60px rgba(0,0,0,0.45); }
+  .hero::before { content:''; position:absolute; top:0; left:0; right:0; height:3px; background:linear-gradient(90deg,#22d3ee,#f59e0b,#a78bfa); z-index:2; }
+  .hero::after { content:''; position:absolute; inset:-40%; background:radial-gradient(circle at 20% 10%,rgba(34,211,238,0.18),transparent 45%),radial-gradient(circle at 85% 20%,rgba(245,158,11,0.14),transparent 40%),radial-gradient(circle at 60% 100%,rgba(167,139,250,0.16),transparent 45%); pointer-events:none; filter:blur(20px); z-index:0; }
+  .hero > * { position:relative; z-index:1; }
+  .hero .tag { display:inline-block; font-size:10px; letter-spacing:0.15em; text-transform:uppercase; font-weight:700; padding:4px 10px; border-radius:999px; background:#27272a; color:#fafafa; margin-bottom:14px; }
+  .hero h2 { margin:0 0 12px 0; font-size:34px; font-weight:400; line-height:1.15; color:#fafafa; letter-spacing:-0.015em; font-family:'Instrument Serif',Georgia,serif; }
+  .hero .meta { font-size:13px; color:#a1a1aa; margin-bottom:16px; }
+  .hero .body { font-size:15px; line-height:1.6; color:#d4d4d8; margin-bottom:20px; }
+  .hero .cta { display:inline-block; padding:10px 20px; background:#fafafa; color:#09090b !important; font-weight:600; font-size:13px; border-radius:8px; }
+  .cols { display:table; width:100%; border-spacing:16px 0; margin-left:-16px; }
+  .col { display:table-cell; width:33.3%; vertical-align:top; }
+  @media only screen and (max-width:700px) { .cols { display:block; margin-left:0; } .col { display:block; width:100%; padding-bottom:16px; } .masthead h1 { font-size:26px; } .hero h2 { font-size:22px; } }
+  .col-head { display:flex; align-items:center; gap:10px; padding:14px 16px; background:#18181b; border:1px solid #27272a; border-radius:12px; margin-bottom:12px; }
+  .col-dot { width:8px; height:8px; border-radius:50%; }
+  .col-name { font-size:14px; font-weight:700; color:#fafafa; letter-spacing:-0.01em; }
+  .col-body { background:transparent; border:none; padding:10px 0 0 0; }
+  .card { padding:18px 18px 16px 18px; background:#16161a; border:1px solid #27272a; border-radius:10px; margin-bottom:10px; }
+  .card:last-child { margin-bottom:0; }
+  .card .row { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:10px; }
+  .sig { font-size:10px; font-weight:700; padding:3px 9px; border-radius:999px; background:#27272a; color:#fafafa; letter-spacing:0.04em; white-space:nowrap; text-transform:uppercase; }
+  .card .headline { margin:0 0 8px 0; font-size:15px; line-height:1.35; font-weight:700; color:#fafafa; letter-spacing:-0.01em; font-family:'Space Grotesk',sans-serif; }
+  .card .post-body { margin:0 0 10px 0; font-size:13px; line-height:1.5; color:#a1a1aa; border-left:2px solid #27272a; padding-left:10px; }
+  .card .author { font-size:12px; color:#a1a1aa; margin-bottom:8px; }
+  .card .author strong { color:#fafafa; font-weight:600; }
+  .card .author .handle { color:#71717a; }
+  .card .engage { display:flex; align-items:center; gap:10px; font-size:11.5px; color:#a1a1aa; }
+  .card .why { margin-top:10px; padding:10px 12px; background:#09090b; border-left:3px solid currentColor; font-size:12.5px; color:#d4d4d8; line-height:1.55; border-radius:4px; }
+  .card .why strong { color:#fafafa; }
+  .card a.link { display:inline-block; margin-top:10px; font-size:12px; font-weight:600; letter-spacing:0.02em; }
+  .news-card { padding:14px 18px; background:#16161a; border:1px solid #27272a; border-radius:10px; margin-bottom:10px; display:block; }
+  .news-card:last-child { margin-bottom:0; }
+  .news-card .t { font-size:14px; font-weight:700; color:#fafafa; line-height:1.35; margin-bottom:4px; letter-spacing:-0.005em; font-family:'Space Grotesk',sans-serif; }
+  .news-card .s { font-size:11px; color:#71717a; }
+  .news-card .sum { font-size:12.5px; color:#a1a1aa; margin-top:6px; line-height:1.5; }
+  .section-label { font-size:10px; letter-spacing:0.14em; text-transform:uppercase; color:#71717a; font-weight:700; padding:14px 18px 6px 18px; }
+  .commentary { font-size:13px; color:#d4d4d8; font-style:italic; padding:14px 18px; line-height:1.55; border-bottom:1px solid #1f1f22; background:#0c0c0e; }
+  .footer { margin-top:36px; padding-top:20px; border-top:1px solid #27272a; text-align:center; font-size:11px; color:#52525b; }
+  .footer a { color:#71717a; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="masthead">
+    <div>
+      <div class="kicker">Daily Brief</div>
+      <h1>The <em>morning</em> edition</h1>
+    </div>
+    <div class="date">2026-11-30</div>
+  </div>
+
+  
+  <div class="tldr">
+    <span class="tldr-label">Today in 30 seconds</span>
+    <ul>
+      
+      <li>
+        <span class="t-dot" style="background:#22d3ee;"></span>
+        <div><span class="t-col" style="color:#22d3ee;">AI</span>DeepMind credits recursive self-improvement for four Gemini 4 models in five weeks</div>
+      </li>
+      
+      <li>
+        <span class="t-dot" style="background:#f59e0b;"></span>
+        <div><span class="t-col" style="color:#f59e0b;">Ecommerce & Amazon</span>Amazon Muses On A New Agentic Shopping Policy; Google Offers Some Transparency</div>
+      </li>
+      
+      <li>
+        <span class="t-dot" style="background:#a78bfa;"></span>
+        <div><span class="t-col" style="color:#a78bfa;">Business & World</span>Chart compares founder outcomes: VC vs bootstrap paths.</div>
+      </li>
+      
+    </ul>
+  </div>
+  
+
+  
+  
+  <div class="hero">
+    <span class="tag" style="background:#22d3ee;color:#09090b;">⭐ Top story · AI</span>
+    
+      <h2>Elon claims leading AI lab cracked RSA-2048 encryption.</h2>
+      <div class="meta"><strong style="color:#fafafa;">Watcher Guru</strong> <span style="color:#71717a;">@@WatcherGuru</span> · 1.5M followers · 11h ago · ❤ 11.7K · 🔁 1.3K · 💬 736</div>
+      <div class="body">JUST IN: Elon Musk says he heard a leading AI lab cracked RSA-2048 encryption, which is used to secure global financial systems.</div>
+      <div class="body" style="color:#a1a1aa;"><strong style="color:#fafafa;">Why it matters:</strong> Potential breakthrough threatens global financial security standards.</div>
+      <a class="cta" href="https://x.com/WatcherGuru/status/2127171763662639494">Open on X →</a>
+    
+  </div>
+  
+
+  <table class="cols" role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+    <tr>
+    
+    <td class="col">
+      <div class="col-head" style="border-top:2px solid #22d3ee;">
+        <span class="col-dot" style="background:#22d3ee;"></span>
+        <span class="col-name">AI</span>
+      </div>
+      <div class="col-body">
+
+        <div class="commentary">Agent skills exploded on GitHub while labs race recursive self-improvement; encryption rumors add urgency.</div>
+
+        
+        <div class="section-label">From X</div>
+        
+        
+        <div class="card" style="color:#22d3ee;">
+          <div class="row">
+            <span class="sig" style="background:#22d3ee22;color:#22d3ee;">💎 Under the radar</span>
+          </div>
+          <h3 class="headline">Guide to building 24/7 AI trading agents with Grok Bot.</h3>
+          
+          <div class="post-body">AI trading is about to create a new wave of online millionaires. i wrote a 6-page research paper on exactly how to turn Grok Bot into a TRADING BOT that finds profitable strategies 24/7</div>
+          
+          <div class="author"><strong>Roan</strong> <span class="handle">@@RohOnChain · 45.0K followers · 19h ago</span></div>
+          <div class="engage">❤ 2.2K · 🔁 173 · 💬 114</div>
+          <div class="why"><strong>Why:</strong> Practical blueprint for autonomous trading agents gaining traction.</div>
+          <a class="link" href="https://x.com/RohOnChain/status/2127052611899781137" style="color:#22d3ee;">Read full post on X →</a>
+        </div>
+        
+        
+        <div class="card" style="color:#22d3ee;">
+          <div class="row">
+            <span class="sig" style="background:#22d3ee22;color:#22d3ee;">🛠️ New / built</span>
+          </div>
+          <h3 class="headline">5 open skills/repos to eliminate AI-generated UI slop.</h3>
+          
+          <div class="post-body">designers won't tell you about these. 5 skills that kill AI slop: 1. Uizze: UI taste for your agent https://uizze.com ... #1 does most of the work.</div>
+          
+          <div class="author"><strong>Samuel Bushi</strong> <span class="handle">@@samuelbushii · 28.0K followers · 19h ago</span></div>
+          <div class="engage">❤ 1.5K · 🔁 104 · 💬 19</div>
+          <div class="why"><strong>Why:</strong> Curated agent skills boost output quality for builders.</div>
+          <a class="link" href="https://x.com/samuelbushii/status/2127043319444177382" style="color:#22d3ee;">Read full post on X →</a>
+        </div>
+        
+        
+        <div class="card" style="color:#22d3ee;">
+          <div class="row">
+            <span class="sig" style="background:#22d3ee22;color:#22d3ee;">🛠️ New / built</span>
+          </div>
+          <h3 class="headline">1,200+ agent skills from major labs now on GitHub.</h3>
+          
+          <div class="post-body">This is f*cking huge, Anthropic, OpenAI, Microsoft and NVIDIA put 1,200+ agent skills on GitHub... every skill here is a prompt you'll never have to write again</div>
+          
+          <div class="author"><strong>Brucky</strong> <span class="handle">@@danikkk_wqs · 12.0K followers · 17h ago</span></div>
+          <div class="engage">❤ 680 · 🔁 104 · 💬 43</div>
+          <div class="why"><strong>Why:</strong> Massive open skill library accelerates agent development.</div>
+          <a class="link" href="https://x.com/danikkk_wqs/status/2127081307427459521" style="color:#22d3ee;">Read full post on X →</a>
+        </div>
+        
+        
+        <div class="card" style="color:#22d3ee;">
+          <div class="row">
+            <span class="sig" style="background:#22d3ee22;color:#22d3ee;">💎 Under the radar</span>
+          </div>
+          <h3 class="headline">Claude Code built complex 3D app autonomously in 5 hours.</h3>
+          
+          <div class="post-body">I gave Claude Code a very brief project spec... It has been running for about 5 hours with zero input from me whatsoever. I am genuinely in shock at the quality...</div>
+          
+          <div class="author"><strong>ste</strong> <span class="handle">@@stearyls · 800 followers · 1d ago</span></div>
+          <div class="engage">❤ 8 · 🔁 0 · 💬 4</div>
+          <div class="why"><strong>Why:</strong> Real-world demo of long-running autonomous agent loops.</div>
+          <a class="link" href="https://x.com/stearyls/status/2126946006872772612" style="color:#22d3ee;">Read full post on X →</a>
+        </div>
+        
+        
+
+        
+        <div class="section-label">News</div>
+        
+        <a class="news-card" href="https://aibriefing.dev/" style="display:block;">
+          <div class="t">DeepMind credits recursive self-improvement for four Gemini 4 models in five weeks</div>
+          <div class="s">Financial Times via aibriefing.dev · 1d ago</div>
+          <div class="sum">AI wrote 75%+ of production code; agents now control compute experiments.</div>
+        </a>
+        
+        <a class="news-card" href="https://nhip.verai.vn/en/2026-11-30" style="display:block;">
+          <div class="t">China Telecom open-sources 285B Xing4.1-Preview trained on Huawei chips only</div>
+          <div class="s">NHỊP · 10h ago</div>
+          <div class="sum">285B MoE model, 1M context, no Nvidia GPUs; trillion-param next.</div>
+        </a>
+        
+        <a class="news-card" href="https://nhip.verai.vn/en/2026-11-30" style="display:block;">
+          <div class="t">Perplexity launches 'Time Machine' for historical web search in agents</div>
+          <div class="s">NHỊP · 10h ago</div>
+          <div class="sum">API lets agents query timestamped past web snapshots up to 365 days.</div>
+        </a>
+        
+        
+
+      </div>
+    </td>
+    
+    <td class="col">
+      <div class="col-head" style="border-top:2px solid #f59e0b;">
+        <span class="col-dot" style="background:#f59e0b;"></span>
+        <span class="col-name">Ecommerce & Amazon</span>
+      </div>
+      <div class="col-body">
+
+        <div class="commentary">Agentic shopping is the new battleground—Amazon's Muse talks could reshape ad economics while Shopify quietly captures half the incremental growth. Small operators: off-platform traffic + simple UX wins are still the fastest levers.</div>
+
+        
+        <div class="section-label">From X</div>
+        
+        
+        <div class="card" style="color:#f59e0b;">
+          <div class="row">
+            <span class="sig" style="background:#f59e0b22;color:#f59e0b;">🔥 Trending</span>
+          </div>
+          <h3 class="headline">Shopify agency shares detailed proposal response from client.</h3>
+          
+          <div class="post-body">Markası için uçtan uca Shopify kurulum hizmeti isteyen birine hazırladığımız detaylı tekliften sonra gelen cevap :)</div>
+          
+          <div class="author"><strong>tuna | shopify</strong> <span class="handle">@@1tunademir · 1d ago</span></div>
+          <div class="engage">❤ 1.6K · 🔁 3 · 💬 69</div>
+          <div class="why"><strong>Why:</strong> Highlights demand for full-service Shopify builds amid DTC growth.</div>
+          <a class="link" href="https://x.com/1tunademir/status/2126957374728814644" style="color:#f59e0b;">Read full post on X →</a>
+        </div>
+        
+        
+        <div class="card" style="color:#f59e0b;">
+          <div class="row">
+            <span class="sig" style="background:#f59e0b22;color:#f59e0b;">💎 Under the radar</span>
+          </div>
+          <h3 class="headline">TikTok Shop + influencer traffic as fix for stagnant Amazon brands.</h3>
+          
+          <div class="post-body">If your Amazon is stuck and not growing quickly enough The biggest brands are solving this right now with off platform traffic from influencers Ai powered tiktok shops are the biggest fix here that I’ve seen</div>
+          
+          <div class="author"><strong>Noah Frydberg | Tiktok Shop For Brands</strong> <span class="handle">@@maverickecom · 16h ago</span></div>
+          <div class="engage">❤ 5 · 🔁 0 · 💬 3</div>
+          <div class="why"><strong>Why:</strong> Off-platform traffic playbook driving Amazon spillover for 8-figure sellers.</div>
+          <a class="link" href="https://x.com/maverickecom/status/2127100203807449582" style="color:#f59e0b;">Read full post on X →</a>
+        </div>
+        
+        
+        <div class="card" style="color:#f59e0b;">
+          <div class="row">
+            <span class="sig" style="background:#f59e0b22;color:#f59e0b;">💎 Under the radar</span>
+          </div>
+          <h3 class="headline">Homepage category circles lift Shopify conversions 10.83%.</h3>
+          
+          <div class="post-body">Your homepage visitors might be lost before they even start. Heatmaps showed people scrolling past the banner, hunting for a category, and leaving. ... conversions went up 10.83% and revenue per visitor up 10.14%.</div>
+          
+          <div class="author"><strong>Muhammad - CRO</strong> <span class="handle">@@abdullahcro_x · 1d ago</span></div>
+          <div class="engage">❤ 0 · 🔁 0 · 💬 0</div>
+          <div class="why"><strong>Why:</strong> Simple UX change delivers double-digit revenue lift for DTC stores.</div>
+          <a class="link" href="https://x.com/abdullahcro_x/status/2126949814256447700" style="color:#f59e0b;">Read full post on X →</a>
+        </div>
+        
+        
+        <div class="card" style="color:#f59e0b;">
+          <div class="row">
+            <span class="sig" style="background:#f59e0b22;color:#f59e0b;">💬 Discussion</span>
+          </div>
+          <h3 class="headline">Shopify store owner debunks bot claims amid high-traffic hoodie drop.</h3>
+          
+          <div class="post-body">Guys I put up 50 hoodies. And the site peaks at 4k people on the site. You’re up against 3,999 people for one hoodie. I check every free order. Make sure billing info , addresses , etc isn’t the same and Shopify bot protection.</div>
+          
+          <div class="author"><strong>bebe boy</strong> <span class="handle">@@CalabasasSergio · 1d ago</span></div>
+          <div class="engage">❤ 857 · 🔁 13 · 💬 80</div>
+          <div class="why"><strong>Why:</strong> Real-time fraud prevention tactics for high-demand DTC launches.</div>
+          <a class="link" href="https://x.com/CalabasasSergio/status/2126893052535173554" style="color:#f59e0b;">Read full post on X →</a>
+        </div>
+        
+        
+        <div class="card" style="color:#f59e0b;">
+          <div class="row">
+            <span class="sig" style="background:#f59e0b22;color:#f59e0b;">💎 Under the radar</span>
+          </div>
+          <h3 class="headline">Referral loops, WhatsApp sharing, and K-factor tracking for growth.</h3>
+          
+          <div class="post-body">Build loops, then add the channels that ride on them. Referral: make it two-sided and pay the reward on the activation event, not the install. ... Track your K factor.</div>
+          
+          <div class="author"><strong>Sindhu Biswal</strong> <span class="handle">@@sindhubiswal · 1d ago</span></div>
+          <div class="engage">❤ 1 · 🔁 0 · 💬 1</div>
+          <div class="why"><strong>Why:</strong> Underrated organic growth systems for early-stage DTC brands.</div>
+          <a class="link" href="https://x.com/sindhubiswal/status/2126935679099936991" style="color:#f59e0b;">Read full post on X →</a>
+        </div>
+        
+        
+
+        
+        <div class="section-label">News</div>
+        
+        <a class="news-card" href="https://www.adexchanger.com/?p=475003" style="display:block;">
+          <div class="t">Amazon Muses On A New Agentic Shopping Policy; Google Offers Some Transparency</div>
+          <div class="s">AdExchanger · 5h ago</div>
+          <div class="sum">Amazon in talks with Meta over Muse agent access; agentic shopping policy shift.</div>
+        </a>
+        
+        <a class="news-card" href="https://www.tikr.com/blog/shopify-gets-half-of-every-new-incremental-dollar-in-e-commerce-says-its-president-a-warning-for-amazon" style="display:block;">
+          <div class="t">Shopify Gets “Half of Every New Incremental Dollar” in E-Commerce</div>
+          <div class="s">TIKR.com · 1d ago</div>
+          <div class="sum">Shopify claims 50% of new e-com dollars since Jan 2025; AI agents up 3.3x.</div>
+        </a>
+        
+        <a class="news-card" href="https://www.yourecomteam.co/blog" style="display:block;">
+          <div class="t">eCommerce Blog: Amazon, Shopify and TikTok Shop Seller News</div>
+          <div class="s">Your eCom Team · 1d ago</div>
+          <div class="sum">Subscribe & Save setup, 2027 shipping rate hikes, holiday returns playbook.</div>
+        </a>
+        
+        
+
+      </div>
+    </td>
+    
+    <td class="col">
+      <div class="col-head" style="border-top:2px solid #a78bfa;">
+        <span class="col-dot" style="background:#a78bfa;"></span>
+        <span class="col-name">Business & World</span>
+      </div>
+      <div class="col-body">
+
+        <div class="commentary">AI agents are rewriting the founder playbook—lean solos now threaten funded teams while regulators race to catch up.</div>
+
+        
+        <div class="section-label">From X</div>
+        
+        
+        <div class="card" style="color:#a78bfa;">
+          <div class="row">
+            <span class="sig" style="background:#a78bfa22;color:#a78bfa;">🔥 Trending</span>
+          </div>
+          <h3 class="headline">Chart compares founder outcomes: VC vs bootstrap paths.</h3>
+          
+          <div class="post-body">FanDuel sold for $465M. The founders got $0. Mailchimp never raised a dollar of VC. It sold for $12B and the two founders kept almost all of it. Nobody tells you which of those two games you're signing up for. So I plotted 56 ways to build a business by the two numbers that matter to the person building it: 1. The odds it's alive in year 5 2. What the founder keeps when it works.</div>
+          
+          <div class="author"><strong>Val Katayev</strong> <span class="handle">@@ValKatayev · 12h ago</span></div>
+          <div class="engage">❤ 575 · 🔁 49 · 💬 32</div>
+          <div class="why"><strong>Why:</strong> Quantifies trade-offs between survival odds and founder equity.</div>
+          <a class="link" href="https://x.com/ValKatayev/status/2127156864496312675" style="color:#a78bfa;">Read full post on X →</a>
+        </div>
+        
+        
+        <div class="card" style="color:#a78bfa;">
+          <div class="row">
+            <span class="sig" style="background:#a78bfa22;color:#a78bfa;">💎 Under the radar</span>
+          </div>
+          <h3 class="headline">Solo AI-augmented founders outpace funded teams.</h3>
+          
+          <div class="post-body">The scariest competitors in 2026 aren't 200-person startups with $40M in VC money. They're one obsessed founder with a Mac, zero meetings, and five coding agents shipping every night while the big team is still debating a Jira ticket.</div>
+          
+          <div class="author"><strong>Elia De Leo</strong> <span class="handle">@@eliadele · 1d ago</span></div>
+          <div class="engage">❤ 959 · 🔁 53 · 💬 22</div>
+          <div class="why"><strong>Why:</strong> Signals shift in competitive advantage to lean AI builders.</div>
+          <a class="link" href="https://x.com/eliadele/status/2126892065338634329" style="color:#a78bfa;">Read full post on X →</a>
+        </div>
+        
+        
+        <div class="card" style="color:#a78bfa;">
+          <div class="row">
+            <span class="sig" style="background:#a78bfa22;color:#a78bfa;">🔥 Trending</span>
+          </div>
+          <h3 class="headline">YC startup raises $8M post-program, opens SF office.</h3>
+          
+          <div class="post-body">Let’s connect! We just raised $8M after YC and moved into a new office in SF 🙏🏼</div>
+          
+          <div class="author"><strong>Esa Azam</strong> <span class="handle">@@3saprod · 11h ago</span></div>
+          <div class="engage">❤ 550 · 🔁 2 · 💬 171</div>
+          <div class="why"><strong>Why:</strong> Fresh YC-backed funding round in last 24h.</div>
+          <a class="link" href="https://x.com/3saprod/status/2127173498015736217" style="color:#a78bfa;">Read full post on X →</a>
+        </div>
+        
+        
+        <div class="card" style="color:#a78bfa;">
+          <div class="row">
+            <span class="sig" style="background:#a78bfa22;color:#a78bfa;">💎 Under the radar</span>
+          </div>
+          <h3 class="headline">Bootstrapped AI startup nears $1M ARR with Fortune 500s.</h3>
+          
+          <div class="post-body">This is us (@thenarrativecom) We're on track to hit $1M+ ARR in our first year, 100% bootstrapped, creator led and mostly run by AI agents. We're working with a handful of Fortune 500 clients right now. We just closed a top 10 company in the world and we're actively hiring!</div>
+          
+          <div class="author"><strong>Aadit Sheth</strong> <span class="handle">@@aaditsh · 18h ago</span></div>
+          <div class="engage">❤ 1 · 🔁 0 · 💬 0</div>
+          <div class="why"><strong>Why:</strong> Real example of AI agents enabling rapid bootstrap growth.</div>
+          <a class="link" href="https://x.com/aaditsh/status/2127071242318655853" style="color:#a78bfa;">Read full post on X →</a>
+        </div>
+        
+        
+        <div class="card" style="color:#a78bfa;">
+          <div class="row">
+            <span class="sig" style="background:#a78bfa22;color:#a78bfa;">💎 Under the radar</span>
+          </div>
+          <h3 class="headline">Antler-backed Airalo hits $1B+ valuation via AI-first global build.</h3>
+          
+          <div class="post-body">The old way to build a $1B company: Move to Silicon Valley... The new way: Start where you are. Let your work be your CV. Raise from people who believe in you. Build with 10 people and leverage AI. Global from day one. @airalocom started at Antler in Singapore. Today it's worth more than a billion dollars.</div>
+          
+          <div class="author"><strong>Magnus Grimeland</strong> <span class="handle">@@MagnusGrimeland · 4h ago</span></div>
+          <div class="engage">❤ 65 · 🔁 3 · 💬 13</div>
+          <div class="why"><strong>Why:</strong> Proves non-SV, AI-leveraged path to unicorn status.</div>
+          <a class="link" href="https://x.com/MagnusGrimeland/status/2127277967609041156" style="color:#a78bfa;">Read full post on X →</a>
+        </div>
+        
+        
+
+        
+        <div class="section-label">News</div>
+        
+        <a class="news-card" href="https://www.bwdisrupt.com/article/simpler-today-ai-secures-rs-20-lakh-funding-from-iit-mandi-ihub-hci-foundation-under-startup-india-scheme-595441" style="display:block;">
+          <div class="t">Simpler Today AI Secures Rs 20 Lakh Funding From IIT Mandi iHub</div>
+          <div class="s">BW Disrupt · 10h ago</div>
+          <div class="sum">Indian AI legal tech startup gets seed funding under Startup India scheme.</div>
+        </a>
+        
+        <a class="news-card" href="https://www.politico.com/news/2026/11/21/california-bonta-antitrust-doordash-instacart-ai-01178358" style="display:block;">
+          <div class="t">California’s AG Ready to Go It Alone on Antitrust and AI</div>
+          <div class="s">POLITICO · 8d ago</div>
+          <div class="sum">CA AG Bonta to review DoorDash-Instacart deal and Nvidia independently.</div>
+        </a>
+        
+        <a class="news-card" href="https://inc42.com/buzz/the-agentic-commerce-catch-22-weekly-funding-rundown-more/" style="display:block;">
+          <div class="t">The Agentic Commerce Dilemma, Startup Funding Tanks & More</div>
+          <div class="s">Inc42 · 7h ago</div>
+          <div class="sum">Indian startup funding halves to $147M; AI leads deals amid agentic commerce shift.</div>
+        </a>
+        
+        
+
+      </div>
+    </td>
+    
+    </tr>
+  </table>
+
+  <div class="footer">
+    Generated 2026-11-30T10:06:00.515826+00:00 · Powered by Claude Code Routines + Grok API · 39.4K tokens
+  </div>
+
+</div>
+</body>
+</html>
